@@ -1,19 +1,80 @@
-# 👋 Hi! I'm Hadeel Abdellatif, a computer engineer💻.
-<br>![Computer Engineering](https://drive.google.com/uc?export=view&id=1_r9bbE_yDahHusQ6V6j3BL7h7G14GPj_)
+<div align="center">
 
-# ✨ About Me<be>
-🎓 Graduated with a degree in Computer Engineering from Birzeit University in 2024.<br>⚡ I'm into web development (both front and back end with ASP.NET), software engineering, computer vision, AI's natural language processing, machine learning, and embedded systems.<br>💬 Have any tech questions? Feel free to ask, I enjoy learning and assisting others!<br>
+<img src="./assets/hadeel-banner.svg" width="100%" alt="Hadeel Abdellatif — Software Engineer" />
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)]([https://linkedin.com/in/HadeelAbdellatif](https://www.linkedin.com/in/hadeel-abdellatif-89aa0124a/))
-[![Gmail](https://img.shields.io/badge/Gmail-%23D14836.svg?logo=gmail&logoColor=white)](mailto:hadeel.abdellatif2001@gmail.com)
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=22&amp;duration=3000&amp;pause=900&amp;color=A78BFA&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Software+Engineer;Frontend+%26+Full-Stack+Developer;Building+with+Agentic+AI" alt="Animated professional roles" />
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=flat&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=flat&logo=.net&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=flat&logo=bootstrap&logoColor=white) ![Qt](https://img.shields.io/badge/Qt-%23217346.svg?style=flat&logo=Qt&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300000f.svg?style=flat&logo=mysql&logoColor=white)
-# 📊 GitHub Stats:
-<!--![](https://github-readme-stats.vercel.app/api?username=HadelAbdellatif&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>-->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hadeel-abdellatif-89aa0124a/)
+[![Email](https://img.shields.io/badge/Email-Say_Hello-0F766E?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hadeel.abdellatif2001@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-242938?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HadelAbdellatif)
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=HadelAbdellatif&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+</div>
 
+## ⚡ 01 / Beyond the code
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+Software Engineer with **2+ years of professional experience** in frontend and full-stack development, building production-grade applications and AI-powered solutions.
+
+- 🎓 B.Sc. in Computer Systems Engineering — Birzeit University, 2024
+- 💻 Led frontend architecture and development for three production systems
+- 🤖 Exploring agentic AI, RAG, MCP and intelligent automation
+- 🏆 First-place winner — City Compass AI competition
+- 🌍 Open to remote and hybrid software engineering opportunities
+
+## 🛠️ 02 / Technology stack
+
+**Frontend & UI Engineering**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css,vite" alt="Frontend skills" />
+
+**Backend & Data**
+
+<img src="https://skillicons.dev/icons?i=python,flask,fastapi,dotnet,cs,mysql,firebase,supabase" alt="Backend skills" />
+
+**AI & Agentic Systems**
+
+![LangChain](https://img.shields.io/badge/LangChain-171717?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-312E81?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge)
+![MCP](https://img.shields.io/badge/MCP-4338CA?style=for-the-badge)
+![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
+
+**Engineering Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,figma,vscode,cpp,java" alt="Engineering tools" />
+
+## 🚀 03 / Selected projects
+
+| Project | Highlights |
+| :--- | :--- |
+| 🏆 **City Compass** | First-place AI competition project |
+| 🤖 **Nakhla IT Helpdesk Agent** | Agentic AI assistant using Python, LangGraph, RAG, MCP, FastAPI and Gradio |
+| 🎓 **Mr. BZU Chatbot** | University RAG assistant using GPT, LangChain, Flask and Firebase |
+| 🛡️ **Insurance AI Platform** | AI-assisted insurance and pension workflows — in development |
+
+## 💼 04 / Professional journey
+
+| Role | Organization |
+| :--- | :--- |
+| Platform & Application Developer — Frontend Lead | Metajir / ZolZolZol |
+| Full Stack Engineer | Bridgz |
+| Frontend Engineer Intern | SynergyMed |
+
+## 📊 05 / GitHub activity
+
+<div align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=HadelAbdellatif&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HadelAbdellatif&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com/?user=HadelAbdellatif&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub streak" />
+
+</div>
+
+<!-- CONTRIBUTION_SNAKE -->
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=17&amp;duration=3000&amp;pause=1000&amp;color=A78BFA&amp;center=true&amp;vCenter=true&amp;width=550&amp;lines=Always+curious.+Always+learning.;Let's+build+something+meaningful." alt="Always curious. Always learning." />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:10152e,50:5932a0,100:9675e8&amp;height=100&amp;section=footer" width="100%" alt="" />
+
+</div>
